@@ -1,0 +1,8 @@
+[Unit]
+Description=Self-hosted game stream host for Moonlight.
+
+[Service]
+ExecStart=/usr/bin/sunshine
+
+[Install]
+WantedBy=default.target
